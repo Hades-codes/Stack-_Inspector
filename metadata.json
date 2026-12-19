@@ -1,0 +1,6 @@
+{
+  "name": "Stack Inspector",
+  "description": "Full-stack visualizer and API inspector for a signed 64-bit integer MinStack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
